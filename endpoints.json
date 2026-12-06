@@ -1,0 +1,42 @@
+[
+  {
+    "id": "community_openrouter_llama",
+    "name": "OpenRouter (Llama 3.3 70B Free)",
+    "baseUrl": "https://openrouter.ai/api/v1",
+    "model": "meta-llama/llama-3.3-70b-instruct:free",
+    "type": "cloud_free",
+    "notes": "Free community-tier Llama 3.3 70B via OpenRouter (free account API key)."
+  },
+  {
+    "id": "community_groq_llama",
+    "name": "Groq (Llama 3.3 70B Free Tier)",
+    "baseUrl": "https://api.groq.com/openai/v1",
+    "model": "llama-3.3-70b-versatile",
+    "type": "cloud_free",
+    "notes": "Ultra-fast inference with free developer tier on Groq."
+  },
+  {
+    "id": "community_cerebras_llama",
+    "name": "Cerebras Free Tier",
+    "baseUrl": "https://api.cerebras.ai/v1",
+    "model": "llama3.1-8b",
+    "type": "cloud_free",
+    "notes": "High-speed OpenAI-compatible free developer endpoint."
+  },
+  {
+    "id": "community_google_gemini",
+    "name": "Google AI Studio (Gemini Flash)",
+    "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai/",
+    "model": "gemini-2.5-flash",
+    "type": "cloud_free",
+    "notes": "Google AI Studio free tier via OpenAI-compatible API."
+  },
+  {
+    "id": "community_ollama_local",
+    "name": "Ollama (Local Machine)",
+    "baseUrl": "http://localhost:11434/v1",
+    "model": "llama3.2",
+    "type": "local",
+    "notes": "100% private local inference on your own computer."
+  }
+]

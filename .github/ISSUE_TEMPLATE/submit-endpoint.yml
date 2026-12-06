@@ -1,0 +1,42 @@
+name: Submit Free AI Endpoint
+description: Propose a free or local OpenAI-compatible AI endpoint for the ContextBridge community directory.
+title: "[Endpoint] "
+labels: ["endpoint-submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Endpoint Name
+      placeholder: e.g. OpenRouter (Qwen 2.5 Free)
+    validations:
+      required: true
+  - type: input
+    id: base_url
+    attributes:
+      label: OpenAI-Compatible Base URL (HTTPS or localhost only)
+      placeholder: https://api.example.com/v1
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Recommended Free Model ID
+      placeholder: e.g. llama-3.3-70b-versatile
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Endpoint Type
+      options:
+        - cloud_free
+        - local
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Free Tier Limits & Notes
+      placeholder: Rate limits, whether a free API key is needed, docs URL, etc.
+    validations:
+      required: true
